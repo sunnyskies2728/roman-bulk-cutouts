@@ -1,0 +1,10 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - {name: ra, datatype: float64}
+# - {name: dec, datatype: float64}
+# - {name: type, datatype: string}
+# - {name: F106, datatype: float64}
+# schema: astropy-2.0
+ra dec type F106
+270.9040273092104 -0.19579489010747123 PSF 2e-08
